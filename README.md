@@ -1,8 +1,15 @@
 # wip
 
-<img src="./assets/finalproduct.jpg" width="300">
+## Layout
+
+![Alice keyboard layout](./assets/keyboard-layout.png)
+
+[Open in Keyboard Layout Editor](https://www.keyboard-layout-editor.com/#/gists/dd551b7a735d478776f7428ff06be5f7) · [Layout JSON](./layouts/keyboard-layout.json) · [Paste-ready raw layout](./layouts/keyboard-layout-raw.txt)
+
+To load the saved layout, upload the JSON in KLE or replace the contents of its **Raw data** box with the paste-ready raw layout.
 
 ## Contents
+- [Layout](#layout)
 - [X] [Make parts list](#parts-list)
 - [X] [Solder Diodes](#solder-diodes)
 - [X] [Solder Hot Swaps](#solder-hot-swaps)
@@ -17,7 +24,7 @@
 | PCB | 1x | [Corne PCB Printed using JLCPCB](https://jlcpcb.com/) | $40 |
 | OLED Cover | 2x | [Typeractive](https://typeractive.xyz/products/corne-display-cover) | $10 |
 | OLED | 2x | [OLED 128X32 OLED Display Module 0.91" IIC Communicate for ardunio](https://www.aliexpress.com/item/32777216785.html?spm=a2g0s.9042311.0.0.27424c4dlrgRjA) | $0.30 |
-| Microcontroller | 2x | [TZT Pro Micro ATmega32U4 5V 16MHz Original Chip Type-C](https://www.aliexpress.us/item/2251832581993895.html?spm=a2g0s.9042311.0.0.27424c4dlrgRjA&gatewayAdapt=glo2usa4itemAdapt) | $3 |
+| Microcontroller | 1x | [Adafruit KB2040 — RP2040 with USB-C](https://www.adafruit.com/product/5302) | $9.95 |
 | Keycaps | 42x | Local | $0 |
 | Switches | 42x | Only compatible with MX style - [Cherry MX Black](https://www.aliexpress.us/item/3256806069646359.html?spm=a2g0o.productlist.main.1.4a497310hnQLCq&algo_pvid=73237be8-dd90-41c8-bd4a-edbb61f7318c&algo_exp_id=73237be8-dd90-41c8-bd4a-edbb61f7318c-0&pdp_npi=4%40dis%21USD%217.83%210.99%21%21%2155.50%216.98%21%402101c5b217243508666094488e10c5%2112000036489552473%21sea%21US%212778608228%21ABX&curPageLogUid=zhhR89q5ZmTu&utparam-url=scene%3Asearch%7Cquery_from%3A#nav-review) | $15 |
 | DIODES | 100x | [1N4148W T4 SOD-123](https://www.aliexpress.us/item/2251832735176193.html?spm=a2g0o.cart.0.0.624d38dayf8uXk&mp=1&gatewayAdapt=glo2usa) | $1 |
@@ -60,3 +67,8 @@
 <p>This was my first time soldering so definitely do a better job then I did or you will run into some issues. I had a short across my keyboard due to these two pins being soldered together.</p>
 <img src="./assets/short.jpg" width="300" />
 <p>Additionally, my first PCB was not working properly unfortunately and after thorough testing I had to remake the right half.<p>
+
+## Resources
+
+- [marbastlib](https://github.com/ebastler/marbastlib)
+- [KiCad KBPlacer](https://github.com/adamws/kicad-kbplacer)
