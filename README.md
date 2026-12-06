@@ -1,5 +1,11 @@
 # wip
 
+## Prototype
+
+![Chalice keyboard prototype rendered in KiCad](./assets/chalice-prototype.png)
+
+Chalice prototype rendered in KiCad.
+
 ## Layout
 
 ![Alice keyboard layout](./assets/keyboard-layout.png)
@@ -9,6 +15,7 @@
 To load the saved layout, upload the JSON in KLE or replace the contents of its **Raw data** box with the paste-ready raw layout.
 
 ## Contents
+- [Prototype](#prototype)
 - [Layout](#layout)
 - [X] [Make parts list](#parts-list)
 - [X] [Solder Diodes](#solder-diodes)
