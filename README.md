@@ -44,10 +44,6 @@ To load the saved layout, upload the JSON in KLE or replace the contents of its 
 | Reset Button | 2x | [3X6 4.3mm DIP](https://www.aliexpress.us/item/2255801131587911.html?spm=a2g0o.productlist.main.11.25c42ab7945L0g&algo_pvid=dac85663-e6ab-4edf-8f0b-694a6933e9c6&algo_exp_id=dac85663-e6ab-4edf-8f0b-694a6933e9c6-5&pdp_npi=4%40dis%21USD%211.65%210.99%21%21%211.65%210.99%21%402101fb1017243134978332288e1d60%2110000015703759334%21sea%21US%212778608228%21ABX&curPageLogUid=Pw86YkSPPIYg&utparam-url=scene%3Asearch%7Cquery_from%3A) | $2 |
 | Rubber feet | 8x | [Self Adhesive Round Rubber Bumpers](https://www.aliexpress.us/item/3256803421259871.html?spm=a2g0o.productlist.main.3.20532efcADR9z1&algo_pvid=65a8005d-cd94-42ca-a017-fcf571b98ffc&algo_exp_id=65a8005d-cd94-42ca-a017-fcf571b98ffc-1&pdp_npi=4%40dis%21USD%211.59%210.99%21%21%211.59%210.99%21%402103010b17243068517578144e2184%2112000026474338043%21sea%21US%212778608228%21ABX&curPageLogUid=nqeudm8T1Uhl&utparam-url=scene%3Asearch%7Cquery_from%3A) | $2 |
 
-**Tools**
-| Name | Count | Details | Price |
-|:-|:-|:-|:-|
-
 ## Solder Diodes
 <p>Solder each diode onto the pcb making sure to use flux and match polarity of the diode to the PCB.</p>
 <img src="./assets/diodes.jpg" width="300" />
