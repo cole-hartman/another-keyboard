@@ -14,16 +14,6 @@ Chalice prototype rendered in KiCad.
 
 To load the saved layout, upload the JSON in KLE or replace the contents of its **Raw data** box with the paste-ready raw layout.
 
-## Contents
-- [Prototype](#prototype)
-- [Layout](#layout)
-- [X] [Make parts list](#parts-list)
-- [X] [Solder Diodes](#solder-diodes)
-- [X] [Solder Hot Swaps](#solder-hot-swaps)
-- [X] [Install Top Components](#install-top-components)
-- [X] [Compile and Flash Firmware](#compile-and-flash-firmware)
-- [Warning](#warning)
-
 ## Parts list
 **Keyboard**
 | Name | Count | Details | Price |
@@ -43,33 +33,6 @@ To load the saved layout, upload the JSON in KLE or replace the contents of its 
 | Pins | 50x | [PC Pins](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392) | $8 |
 | Reset Button | 2x | [3X6 4.3mm DIP](https://www.aliexpress.us/item/2255801131587911.html?spm=a2g0o.productlist.main.11.25c42ab7945L0g&algo_pvid=dac85663-e6ab-4edf-8f0b-694a6933e9c6&algo_exp_id=dac85663-e6ab-4edf-8f0b-694a6933e9c6-5&pdp_npi=4%40dis%21USD%211.65%210.99%21%21%211.65%210.99%21%402101fb1017243134978332288e1d60%2110000015703759334%21sea%21US%212778608228%21ABX&curPageLogUid=Pw86YkSPPIYg&utparam-url=scene%3Asearch%7Cquery_from%3A) | $2 |
 | Rubber feet | 8x | [Self Adhesive Round Rubber Bumpers](https://www.aliexpress.us/item/3256803421259871.html?spm=a2g0o.productlist.main.3.20532efcADR9z1&algo_pvid=65a8005d-cd94-42ca-a017-fcf571b98ffc&algo_exp_id=65a8005d-cd94-42ca-a017-fcf571b98ffc-1&pdp_npi=4%40dis%21USD%211.59%210.99%21%21%211.59%210.99%21%402103010b17243068517578144e2184%2112000026474338043%21sea%21US%212778608228%21ABX&curPageLogUid=nqeudm8T1Uhl&utparam-url=scene%3Asearch%7Cquery_from%3A) | $2 |
-
-## Solder Diodes
-<p>Solder each diode onto the pcb making sure to use flux and match polarity of the diode to the PCB.</p>
-<img src="./assets/diodes.jpg" width="300" />
-
-## Solder Hot Swaps
-<p>Solder each hot swap socket onto the pcb making sure to use flux and provide enough solder to hold the socket in place during switch installation / removal.</p>
-<img src="./assets/hotswaps.jpg" width="300" />
-
-## Install Top Components
-<p>Install the controller / OLED bases, reset button, trrs jack, controller, and oled.</p>
-<p>For the controller use the gold pins and for the OLED use 0.5mm copper wire</p>
-<img src="./assets/topcomponents.jpg" width="300" />
-
-## Compile and Flash Firmware
-<a href="https://config.qmk.fm/#/crkbd/rev1/LAYOUT_split_3x6_3">QMK Configurator</a>
-<p>Select keyoard, change layout if desired, and download firmware.</p>
-<a href="https://config.qmk.fm/#/crkbd/rev1/LAYOUT_split_3x6_3">QMK Toolbox</a>
-<p>Download software (windows or mac), hit reset button, flash.</p>
-<p>Unplug, plug in other half, hit reset button, flash.</p>
-<p>Done!</p>
-<img src="./assets/firmware.jpg" width="300" />
-
-## Warning
-<p>This was my first time soldering so definitely do a better job then I did or you will run into some issues. I had a short across my keyboard due to these two pins being soldered together.</p>
-<img src="./assets/short.jpg" width="300" />
-<p>Additionally, my first PCB was not working properly unfortunately and after thorough testing I had to remake the right half.<p>
 
 ## Resources
 
