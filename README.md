@@ -34,3 +34,4 @@ To load the saved layout, upload the JSON in KLE or replace the contents of its 
 
 - [marbastlib](https://github.com/ebastler/marbastlib)
 - [KiCad KBPlacer](https://github.com/adamws/kicad-kbplacer)
+- [KB2040 KiCad symbol and footprint](https://github.com/drewgates/kb2040-kicad)
