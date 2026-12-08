@@ -1,0 +1,7 @@
+# KiCad local settings and temporary files
+*.kicad_prl
+*.lck
+_autosave-*
+*-backups/
+**/.history/
+.DS_Store
